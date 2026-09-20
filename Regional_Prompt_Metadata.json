@@ -1,8 +1,8 @@
 {
   "id": "cfa727c2-7ec3-466f-99d4-1aa573c06299",
   "revision": 0,
-  "last_node_id": 202,
-  "last_link_id": 531,
+  "last_node_id": 207,
+  "last_link_id": 545,
   "nodes": [
     {
       "id": 69,
@@ -60,15 +60,15 @@
       "id": 97,
       "type": "Any to String (Image Saver)",
       "pos": [
-        534.3351250771582,
-        1068.466481257874
+        222.04629050108213,
+        1055.5372953349822
       ],
       "size": [
         269.09375,
         119.25
       ],
       "flags": {},
-      "order": 24,
+      "order": 22,
       "mode": 0,
       "inputs": [
         {
@@ -88,143 +88,10 @@
       ],
       "title": "Scheduler to string",
       "properties": {
-        "aux_id": "alexopus/ComfyUI-Image-Saver",
+        "cnr_id": "comfyui-image-saver",
         "ver": "1d2df13cfca0364fa28be3d40484cbeed33305ac",
         "Node name for S&R": "Any to String (Image Saver)",
-        "cnr_id": "comfyui-image-saver"
-      },
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 93,
-      "type": "Text Concatenate",
-      "pos": [
-        531.722015810773,
-        706.7511033763454
-      ],
-      "size": [
-        272.0625,
-        148.52984682068472
-      ],
-      "flags": {},
-      "order": 19,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "text_a",
-          "shape": 7,
-          "type": "STRING",
-          "link": 508
-        },
-        {
-          "name": "text_b",
-          "shape": 7,
-          "type": "STRING",
-          "link": 162
-        },
-        {
-          "name": "text_c",
-          "shape": 7,
-          "type": "STRING",
-          "link": null
-        },
-        {
-          "name": "text_d",
-          "shape": 7,
-          "type": "STRING",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            165
-          ]
-        }
-      ],
-      "properties": {
-        "aux_id": "ltdrdata/was-node-suite-comfyui",
-        "ver": "44de705818d4663fefefde57ffe0ea5a9ea39df4",
-        "Node name for S&R": "Text Concatenate",
-        "cnr_id": "was-ns"
-      },
-      "widgets_values": [
-        ", ",
-        "true"
-      ],
-      "widgets_values_named": {
-        "delimiter": ", ",
-        "clean_whitespace": "true"
-      },
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 92,
-      "type": "Text Concatenate",
-      "pos": [
-        531.4745629055434,
-        490.11738425069655
-      ],
-      "size": [
-        270,
-        182
-      ],
-      "flags": {},
-      "order": 16,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "text_a",
-          "shape": 7,
-          "type": "STRING",
-          "link": 492
-        },
-        {
-          "name": "text_b",
-          "shape": 7,
-          "type": "STRING",
-          "link": 159
-        },
-        {
-          "name": "text_c",
-          "shape": 7,
-          "type": "STRING",
-          "link": 160
-        },
-        {
-          "name": "text_d",
-          "shape": 7,
-          "type": "STRING",
-          "link": 161
-        }
-      ],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            162
-          ]
-        }
-      ],
-      "title": "Concatenate regions and triggers",
-      "properties": {
-        "aux_id": "ltdrdata/was-node-suite-comfyui",
-        "ver": "44de705818d4663fefefde57ffe0ea5a9ea39df4",
-        "Node name for S&R": "Text Concatenate",
-        "cnr_id": "was-ns"
-      },
-      "widgets_values": [
-        ", ",
-        "true"
-      ],
-      "widgets_values_named": {
-        "delimiter": ", ",
-        "clean_whitespace": "true"
+        "aux_id": "alexopus/ComfyUI-Image-Saver"
       },
       "color": "#233",
       "bgcolor": "#355"
@@ -233,15 +100,15 @@
       "id": 94,
       "type": "Image Saver Metadata",
       "pos": [
-        832.7495526920453,
-        490.27918449096444
+        532.6519587388365,
+        490.0379484829634
       ],
       "size": [
         272.328125,
         698.953125
       ],
       "flags": {},
-      "order": 26,
+      "order": 24,
       "mode": 0,
       "inputs": [
         {
@@ -260,7 +127,7 @@
           "widget": {
             "name": "positive"
           },
-          "link": 165
+          "link": 544
         },
         {
           "name": "negative",
@@ -364,10 +231,10 @@
         }
       ],
       "properties": {
-        "aux_id": "alexopus/ComfyUI-Image-Saver",
+        "cnr_id": "comfyui-image-saver",
         "ver": "1d2df13cfca0364fa28be3d40484cbeed33305ac",
         "Node name for S&R": "Image Saver Metadata",
-        "cnr_id": "comfyui-image-saver"
+        "aux_id": "alexopus/ComfyUI-Image-Saver"
       },
       "widgets_values": [
         "",
@@ -412,15 +279,15 @@
       "id": 107,
       "type": "easy hiresFix",
       "pos": [
-        1133.4293796056497,
-        490.09872847492505
+        833.3317856524408,
+        489.85749246692393
       ],
       "size": [
         306.15625,
         699.8125
       ],
       "flags": {},
-      "order": 25,
+      "order": 23,
       "mode": 0,
       "inputs": [
         {
@@ -462,10 +329,10 @@
         }
       ],
       "properties": {
-        "aux_id": "yolain/ComfyUI-Easy-Use",
+        "cnr_id": "comfyui-easy-use",
         "ver": "1.3.6",
         "Node name for S&R": "easy hiresFix",
-        "cnr_id": "comfyui-easy-use"
+        "aux_id": "yolain/ComfyUI-Easy-Use"
       },
       "widgets_values": [
         "remacri_original.safetensors",
@@ -502,15 +369,15 @@
       "id": 96,
       "type": "Any to String (Image Saver)",
       "pos": [
-        534.4434076888988,
-        905.8958883788431
+        214.1981696841328,
+        895.9503840929809
       ],
       "size": [
         269,
         109.96875
       ],
       "flags": {},
-      "order": 23,
+      "order": 21,
       "mode": 0,
       "inputs": [
         {
@@ -530,10 +397,10 @@
       ],
       "title": "Sampler to string",
       "properties": {
-        "aux_id": "alexopus/ComfyUI-Image-Saver",
+        "cnr_id": "comfyui-image-saver",
         "ver": "1d2df13cfca0364fa28be3d40484cbeed33305ac",
         "Node name for S&R": "Any to String (Image Saver)",
-        "cnr_id": "comfyui-image-saver"
+        "aux_id": "alexopus/ComfyUI-Image-Saver"
       },
       "color": "#233",
       "bgcolor": "#355"
@@ -542,15 +409,15 @@
       "id": 99,
       "type": "Image Saver Simple",
       "pos": [
-        1773.325218288104,
-        495.8971094604626
+        1473.2276243348956,
+        495.65587345246155
       ],
       "size": [
         302.34375,
         695.421875
       ],
       "flags": {},
-      "order": 28,
+      "order": 26,
       "mode": 0,
       "inputs": [
         {
@@ -578,10 +445,10 @@
         }
       ],
       "properties": {
-        "aux_id": "alexopus/ComfyUI-Image-Saver",
+        "cnr_id": "comfyui-image-saver",
         "ver": "1d2df13cfca0364fa28be3d40484cbeed33305ac",
         "Node name for S&R": "Image Saver Simple",
-        "cnr_id": "comfyui-image-saver"
+        "aux_id": "alexopus/ComfyUI-Image-Saver"
       },
       "widgets_values": [
         "Regional_%basemodelname",
@@ -616,8 +483,8 @@
       "id": 128,
       "type": "LoadImage",
       "pos": [
-        1468.228719166053,
-        720.4218611042432
+        1168.1311252128446,
+        720.180625096242
       ],
       "size": [
         273.328125,
@@ -625,7 +492,7 @@
       ],
       "flags": {},
       "order": 0,
-      "mode": 0,
+      "mode": 4,
       "inputs": [],
       "outputs": [
         {
@@ -661,16 +528,16 @@
       "id": 127,
       "type": "ApplySignature",
       "pos": [
-        1470.709450745214,
-        490.16559832519795
+        1170.6118567920057,
+        489.9243623171969
       ],
       "size": [
         268.95375247514767,
         194
       ],
       "flags": {},
-      "order": 27,
-      "mode": 0,
+      "order": 25,
+      "mode": 4,
       "inputs": [
         {
           "name": "image",
@@ -905,8 +772,7 @@
           "name": "STRING",
           "type": "STRING",
           "links": [
-            128,
-            159
+            128
           ]
         }
       ],
@@ -917,10 +783,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "(official style:1.45)"
+        "(official style:1.45), huge breasts"
       ],
       "widgets_values_named": {
-        "value": "(official style:1.45)"
+        "value": "(official style:1.45), huge breasts"
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -939,7 +805,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 21,
+      "order": 19,
       "mode": 0,
       "inputs": [
         {
@@ -961,6 +827,7 @@
           "link": 507
         },
         {
+          "label": "prompt region 1",
           "name": "zone_prompt",
           "type": "STRING",
           "widget": {
@@ -994,6 +861,7 @@
           "link": 490
         },
         {
+          "label": "prompt region 2",
           "name": "zone_prompt_1",
           "type": "STRING",
           "widget": {
@@ -1076,6 +944,14 @@
           "type": "CONDITIONING",
           "links": [
             286
+          ]
+        },
+        {
+          "label": "Prompt",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            544
           ]
         }
       ],
@@ -1200,13 +1076,13 @@
         1024,
         1024,
         1,
-        "3:4 portrait 896x1152"
+        "4:3 landscape 1152x896"
       ],
       "widgets_values_named": {
         "width": 1024,
         "height": 1024,
         "batch_size": 1,
-        "aspect_ratio": "3:4 portrait 896x1152"
+        "aspect_ratio": "4:3 landscape 1152x896"
       }
     },
     {
@@ -1229,8 +1105,7 @@
           "name": "STRING",
           "type": "STRING",
           "links": [
-            132,
-            161
+            132
           ]
         }
       ],
@@ -1241,10 +1116,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "(official style:1.45)"
+        "(official style:1.45), back, huge ass, thick ass"
       ],
       "widgets_values_named": {
-        "value": "(official style:1.45)"
+        "value": "(official style:1.45), back, huge ass, thick ass"
       },
       "color": "#323",
       "bgcolor": "#535"
@@ -1261,7 +1136,7 @@
         695.6503336627438
       ],
       "flags": {},
-      "order": 22,
+      "order": 20,
       "mode": 0,
       "inputs": [
         {
@@ -1374,7 +1249,7 @@
         "previewExposures": []
       },
       "widgets_values": [
-        717034858355752,
+        1124449025500591,
         32,
         4,
         "euler_ancestral",
@@ -1385,7 +1260,7 @@
         1
       ],
       "widgets_values_named": {
-        "seed": 717034858355752,
+        "seed": 1124449025500591,
         "steps": 32,
         "cfg": 4,
         "sampler": "euler_ancestral",
@@ -1499,7 +1374,6 @@
           "name": "trigger_words",
           "type": "STRING",
           "links": [
-            492,
             498,
             505
           ]
@@ -1567,7 +1441,6 @@
           "name": "trigger_words",
           "type": "STRING",
           "links": [
-            160,
             504,
             506
           ]
@@ -1580,13 +1453,13 @@
         "Node name for S&R": "LoraInfoWithPreview"
       },
       "widgets_values": [
-        "drive/Naruto_Shippuden/Tsunade_NS_Anima.safetensors",
+        "drive/Naruto_Shippuden/Sarada_NS_Anima.safetensors",
         1,
         1,
         null
       ],
       "widgets_values_named": {
-        "lora_name": "drive/Naruto_Shippuden/Tsunade_NS_Anima.safetensors",
+        "lora_name": "drive/Naruto_Shippuden/Sarada_NS_Anima.safetensors",
         "strength_model": 1,
         "strength_clip": 1,
         "lora_preview_display": null
@@ -1607,7 +1480,7 @@
       ],
       "flags": {},
       "order": 15,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "text",
@@ -1631,10 +1504,10 @@
         "Node name for S&R": "EditableShowText"
       },
       "widgets_values": [
-        "4K3N0_H, black hair, bow, purple eyes, hair between eyes"
+        "M1K0T0_NS, black eyes, hair intakes, parted bangs, blue hair, long hair, black hair"
       ],
       "widgets_values_named": {
-        "edited_text": "4K3N0_H, black hair, bow, purple eyes, hair between eyes"
+        "edited_text": "M1K0T0_NS, black eyes, hair intakes, parted bangs, blue hair, long hair, black hair"
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -1651,8 +1524,8 @@
         106
       ],
       "flags": {},
-      "order": 18,
-      "mode": 4,
+      "order": 17,
+      "mode": 0,
       "inputs": [
         {
           "name": "on_true",
@@ -1681,20 +1554,20 @@
         }
       ],
       "properties": {
-        "aux_id": "crystian/ComfyUI-Crystools",
+        "cnr_id": "ComfyUI-Crystools",
         "ver": "2f18256c5b5063937106f29a8e0a7db3ae3869b7",
         "Node name for S&R": "Switch string [Crystools]",
-        "cnr_id": "ComfyUI-Crystools"
+        "aux_id": "crystian/ComfyUI-Crystools"
       },
       "widgets_values": [
         "",
         "",
-        true
+        false
       ],
       "widgets_values_named": {
         "on_true": "",
         "on_false": "",
-        "boolean": true
+        "boolean": false
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -1711,8 +1584,8 @@
         157.0682978973307
       ],
       "flags": {},
-      "order": 17,
-      "mode": 4,
+      "order": 16,
+      "mode": 0,
       "inputs": [
         {
           "name": "text",
@@ -1736,10 +1609,10 @@
         "Node name for S&R": "EditableShowText"
       },
       "widgets_values": [
-        "R145_G, hair intakes, hair between eyes, huge ahoge, red hair, blue eyes, ahoge, aqua eyes"
+        "S4R4D4_NS, swept bangs, black eyes, black hair, short hair"
       ],
       "widgets_values_named": {
-        "edited_text": "R145_G, hair intakes, hair between eyes, huge ahoge, red hair, blue eyes, ahoge, aqua eyes"
+        "edited_text": "S4R4D4_NS, swept bangs, black eyes, black hair, short hair"
       },
       "color": "#323",
       "bgcolor": "#535"
@@ -1756,8 +1629,8 @@
         106
       ],
       "flags": {},
-      "order": 20,
-      "mode": 4,
+      "order": 18,
+      "mode": 0,
       "inputs": [
         {
           "name": "on_true",
@@ -1786,10 +1659,10 @@
         }
       ],
       "properties": {
-        "aux_id": "crystian/ComfyUI-Crystools",
+        "cnr_id": "ComfyUI-Crystools",
         "ver": "2f18256c5b5063937106f29a8e0a7db3ae3869b7",
         "Node name for S&R": "Switch string [Crystools]",
-        "cnr_id": "ComfyUI-Crystools"
+        "aux_id": "crystian/ComfyUI-Crystools"
       },
       "widgets_values": [
         "",
@@ -1844,8 +1717,7 @@
           "name": "STRING",
           "type": "STRING",
           "links": [
-            507,
-            508
+            507
           ]
         }
       ],
@@ -1856,11 +1728,11 @@
       },
       "widgets_values": [
         "masterpiece, best quality, amazing quality",
-        "2girls, standing, hug, breast press, looking at viewer, huge breasts, thick thighs, cleavage, smile, red lips, lipstick, lips, parted lips, hair ornament, flower, flower on hair, japanese clothes, kimono, white kimono, off shoulder kimono, back lighting, japanese temple, falling petals, cherry blossom trees"
+        "2girls, side-by-side,\n(huge hips:1.95), (thick thighs:1.5), narrow waist, curvy hips, muscular female, \nhighleg thong, thong, covered pussy, lingerie, lace lingerie, bra,\nlooking at viewer, parted lips, seductive gaze, smile,\nspeech bubble, \"Like what you see, Goku?\" written on speech bubble"
       ],
       "widgets_values_named": {
         "value": "masterpiece, best quality, amazing quality",
-        "value_1": "2girls, standing, hug, breast press, looking at viewer, huge breasts, thick thighs, cleavage, smile, red lips, lipstick, lips, parted lips, hair ornament, flower, flower on hair, japanese clothes, kimono, white kimono, off shoulder kimono, back lighting, japanese temple, falling petals, cherry blossom trees"
+        "value_1": "2girls, side-by-side,\n(huge hips:1.95), (thick thighs:1.5), narrow waist, curvy hips, muscular female, \nhighleg thong, thong, covered pussy, lingerie, lace lingerie, bra,\nlooking at viewer, parted lips, seductive gaze, smile,\nspeech bubble, \"Like what you see, Goku?\" written on speech bubble"
       },
       "color": "#232",
       "bgcolor": "#353"
@@ -1896,12 +1768,12 @@
       "id": 199,
       "type": "Fast Groups Bypasser (rgthree)",
       "pos": [
-        -2545.1615456009404,
-        487.24785140695695
+        -2710.0557822460096,
+        487.2478514069569
       ],
       "size": [
-        247.2955078125,
-        322
+        412.1897444575692,
+        320.6039314366875
       ],
       "flags": {},
       "order": 12,
@@ -1964,46 +1836,6 @@
       0,
       87,
       12,
-      "STRING"
-    ],
-    [
-      159,
-      85,
-      0,
-      92,
-      1,
-      "STRING"
-    ],
-    [
-      160,
-      81,
-      3,
-      92,
-      2,
-      "STRING"
-    ],
-    [
-      161,
-      86,
-      0,
-      92,
-      3,
-      "STRING"
-    ],
-    [
-      162,
-      92,
-      0,
-      93,
-      1,
-      "STRING"
-    ],
-    [
-      165,
-      93,
-      0,
-      94,
-      1,
       "STRING"
     ],
     [
@@ -2279,14 +2111,6 @@
       "FLOAT"
     ],
     [
-      492,
-      183,
-      3,
-      92,
-      0,
-      "STRING"
-    ],
-    [
       497,
       190,
       0,
@@ -2359,11 +2183,11 @@
       "STRING"
     ],
     [
-      508,
-      195,
-      0,
-      93,
-      0,
+      544,
+      87,
+      2,
+      94,
+      1,
       "STRING"
     ]
   ],
@@ -2429,23 +2253,11 @@
       "flags": {}
     },
     {
-      "id": 6,
-      "title": "7. Concatenate strings",
-      "bounding": [
-        521.4745629055434,
-        420.11738425069655,
-        292.8986226044009,
-        776.072366539576
-      ],
-      "color": "#3f789e",
-      "flags": {}
-    },
-    {
       "id": 7,
-      "title": "8. Save metadata",
+      "title": "7. Save metadata",
       "bounding": [
-        822.7495526920453,
-        420.27918449096444,
+        522.6519587388365,
+        420.0379484829634,
         292.33900503786697,
         775.8405753518709
       ],
@@ -2454,10 +2266,10 @@
     },
     {
       "id": 8,
-      "title": "11. Save Image",
+      "title": "10. Save Image",
       "bounding": [
-        1760.399197289157,
-        420.04511211011044,
+        1460.3016033359486,
+        419.80387610210937,
         322.3589362821142,
         775.4325068445669
       ],
@@ -2466,10 +2278,10 @@
     },
     {
       "id": 9,
-      "title": "9. HiresFix",
+      "title": "8. HiresFix",
       "bounding": [
-        1123.4293796056497,
-        420.09872847492505,
+        823.3317856524408,
+        419.857492466924,
         324.38449873654554,
         775.8203449979139
       ],
@@ -2478,10 +2290,10 @@
     },
     {
       "id": 10,
-      "title": "10. Signature",
+      "title": "9. Signature",
       "bounding": [
-        1458.0275981269313,
-        419.90385346883113,
+        1157.9300041737229,
+        419.66261746083006,
         293.8886853938079,
         775.6471045116657
       ],
@@ -2520,8 +2332,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 55,
-          "lastNodeId": 202,
-          "lastLinkId": 531,
+          "lastNodeId": 207,
+          "lastLinkId": 545,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2530,10 +2342,10 @@
         "inputNode": {
           "id": -10,
           "bounding": [
-            -689.1285525326226,
-            406.2811015566378,
+            -797.466925611598,
+            416.36298603891305,
             171.861328125,
-            368.00000000000006
+            368
           ]
         },
         "outputNode": {
@@ -2542,7 +2354,7 @@
             931.3584232191337,
             415.30290641144404,
             128,
-            88
+            108
           ]
         },
         "inputs": [
@@ -2556,8 +2368,8 @@
             ],
             "localized_name": "clip",
             "pos": [
-              -541.2672244076226,
-              430.2811015566378
+              -649.605597486598,
+              440.36298603891305
             ]
           },
           {
@@ -2570,8 +2382,8 @@
             ],
             "localized_name": "negative_conditioning",
             "pos": [
-              -541.2672244076226,
-              450.2811015566378
+              -649.605597486598,
+              460.36298603891305
             ]
           },
           {
@@ -2580,12 +2392,13 @@
             "type": "STRING",
             "linkIds": [
               95,
-              96
+              96,
+              539
             ],
             "localized_name": "base_prompt",
             "pos": [
-              -541.2672244076226,
-              470.2811015566378
+              -649.605597486598,
+              480.36298603891305
             ]
           },
           {
@@ -2593,12 +2406,14 @@
             "name": "zone_prompt",
             "type": "STRING",
             "linkIds": [
-              123
+              123,
+              535
             ],
             "localized_name": "zone_prompt",
+            "label": "prompt region 1",
             "pos": [
-              -541.2672244076226,
-              490.2811015566378
+              -649.605597486598,
+              500.36298603891305
             ]
           },
           {
@@ -2606,13 +2421,14 @@
             "name": "lora_trigger",
             "type": "STRING",
             "linkIds": [
-              499
+              499,
+              534
             ],
             "localized_name": "lora_trigger",
             "label": "lora_trigger 1",
             "pos": [
-              -541.2672244076226,
-              510.2811015566378
+              -649.605597486598,
+              520.362986038913
             ]
           },
           {
@@ -2625,8 +2441,8 @@
             ],
             "localized_name": "lora_strength_model",
             "pos": [
-              -541.2672244076226,
-              530.2811015566379
+              -649.605597486598,
+              540.362986038913
             ]
           },
           {
@@ -2638,8 +2454,8 @@
             ],
             "localized_name": "lora_strength_clip",
             "pos": [
-              -541.2672244076226,
-              550.2811015566379
+              -649.605597486598,
+              560.362986038913
             ]
           },
           {
@@ -2647,12 +2463,14 @@
             "name": "zone_prompt_1",
             "type": "STRING",
             "linkIds": [
-              124
+              124,
+              533
             ],
             "localized_name": "zone_prompt_1",
+            "label": "prompt region 2",
             "pos": [
-              -541.2672244076226,
-              570.2811015566379
+              -649.605597486598,
+              580.362986038913
             ]
           },
           {
@@ -2660,13 +2478,14 @@
             "name": "lora_trigger_1",
             "type": "STRING",
             "linkIds": [
-              500
+              500,
+              532
             ],
             "localized_name": "lora_trigger_1",
             "label": "lora_trigger_2",
             "pos": [
-              -541.2672244076226,
-              590.2811015566379
+              -649.605597486598,
+              600.362986038913
             ]
           },
           {
@@ -2679,8 +2498,8 @@
             ],
             "localized_name": "lora_strength_model_1",
             "pos": [
-              -541.2672244076226,
-              610.2811015566379
+              -649.605597486598,
+              620.362986038913
             ]
           },
           {
@@ -2692,8 +2511,8 @@
             ],
             "localized_name": "strength",
             "pos": [
-              -541.2672244076226,
-              630.2811015566379
+              -649.605597486598,
+              640.362986038913
             ]
           },
           {
@@ -2707,8 +2526,8 @@
             "localized_name": "on_true",
             "label": "Lora name 1",
             "pos": [
-              -541.2672244076226,
-              650.2811015566379
+              -649.605597486598,
+              660.362986038913
             ]
           },
           {
@@ -2722,8 +2541,8 @@
             "localized_name": "on_true_1",
             "label": "Lora name 2",
             "pos": [
-              -541.2672244076226,
-              670.2811015566379
+              -649.605597486598,
+              680.362986038913
             ]
           },
           {
@@ -2736,8 +2555,8 @@
             ],
             "localized_name": "width",
             "pos": [
-              -541.2672244076226,
-              690.2811015566379
+              -649.605597486598,
+              700.362986038913
             ]
           },
           {
@@ -2752,8 +2571,8 @@
             ],
             "localized_name": "height",
             "pos": [
-              -541.2672244076226,
-              710.2811015566379
+              -649.605597486598,
+              720.362986038913
             ]
           },
           {
@@ -2767,8 +2586,8 @@
             ],
             "localized_name": "rect_width",
             "pos": [
-              -541.2672244076226,
-              730.2811015566379
+              -649.605597486598,
+              740.362986038913
             ]
           }
         ],
@@ -2797,6 +2616,19 @@
             "pos": [
               955.3584232191337,
               459.30290641144404
+            ]
+          },
+          {
+            "id": "e830e3c2-7ab3-46dd-bd8a-54e7fc9981eb",
+            "name": "STRING",
+            "type": "STRING",
+            "linkIds": [
+              545
+            ],
+            "label": "Prompt",
+            "pos": [
+              955.3584232191337,
+              479.30290641144404
             ]
           }
         ],
@@ -3179,10 +3011,10 @@
               }
             ],
             "properties": {
-              "aux_id": "crystian/ComfyUI-Crystools",
+              "cnr_id": "ComfyUI-Crystools",
               "ver": "2f18256c5b5063937106f29a8e0a7db3ae3869b7",
               "Node name for S&R": "Switch any [Crystools]",
-              "cnr_id": "ComfyUI-Crystools"
+              "aux_id": "crystian/ComfyUI-Crystools"
             },
             "widgets_values": [
               true
@@ -3230,10 +3062,10 @@
               }
             ],
             "properties": {
-              "aux_id": "crystian/ComfyUI-Crystools",
+              "cnr_id": "ComfyUI-Crystools",
               "ver": "2f18256c5b5063937106f29a8e0a7db3ae3869b7",
               "Node name for S&R": "Switch any [Crystools]",
-              "cnr_id": "ComfyUI-Crystools"
+              "aux_id": "crystian/ComfyUI-Crystools"
             },
             "widgets_values": [
               true
@@ -3423,6 +3255,286 @@
               "rect_width": 448,
               "rect_height": 1152,
               "feather": 10
+            }
+          },
+          {
+            "id": 203,
+            "type": "CR Text Concatenate",
+            "pos": [
+              -401.0868893649817,
+              923.619557401012
+            ],
+            "size": [
+              270,
+              78
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "text1",
+                "name": "text1",
+                "shape": 7,
+                "type": "STRING",
+                "link": 532
+              },
+              {
+                "localized_name": "text2",
+                "name": "text2",
+                "shape": 7,
+                "type": "STRING",
+                "link": 533
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "*",
+                "links": [
+                  537
+                ]
+              },
+              {
+                "localized_name": "show_help",
+                "name": "show_help",
+                "type": "STRING",
+                "links": null
+              }
+            ],
+            "title": "Region 2",
+            "properties": {
+              "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+              "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+              "Node name for S&R": "CR Text Concatenate"
+            },
+            "widgets_values": [
+              ","
+            ],
+            "widgets_values_named": {
+              "separator": ","
+            }
+          },
+          {
+            "id": 204,
+            "type": "CR Text Concatenate",
+            "pos": [
+              -92.95134920143268,
+              914.6032672424772
+            ],
+            "size": [
+              270,
+              78
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "text1",
+                "name": "text1",
+                "shape": 7,
+                "type": "STRING",
+                "link": 534
+              },
+              {
+                "localized_name": "text2",
+                "name": "text2",
+                "shape": 7,
+                "type": "STRING",
+                "link": 535
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "*",
+                "links": [
+                  536
+                ]
+              },
+              {
+                "localized_name": "show_help",
+                "name": "show_help",
+                "type": "STRING",
+                "links": []
+              }
+            ],
+            "title": "Region 1",
+            "properties": {
+              "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+              "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+              "Node name for S&R": "CR Text Concatenate"
+            },
+            "widgets_values": [
+              ","
+            ],
+            "widgets_values_named": {
+              "separator": ","
+            }
+          },
+          {
+            "id": 205,
+            "type": "CR Text Concatenate",
+            "pos": [
+              251.35227391661022,
+              922.473133604823
+            ],
+            "size": [
+              270,
+              78
+            ],
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "text1",
+                "name": "text1",
+                "shape": 7,
+                "type": "STRING",
+                "link": 536
+              },
+              {
+                "localized_name": "text2",
+                "name": "text2",
+                "shape": 7,
+                "type": "STRING",
+                "link": 537
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "*",
+                "links": [
+                  538
+                ]
+              },
+              {
+                "localized_name": "show_help",
+                "name": "show_help",
+                "type": "STRING",
+                "links": []
+              }
+            ],
+            "title": "Concatenate regions",
+            "properties": {
+              "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+              "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+              "Node name for S&R": "CR Text Concatenate"
+            },
+            "widgets_values": [
+              ","
+            ],
+            "widgets_values_named": {
+              "separator": ","
+            }
+          },
+          {
+            "id": 206,
+            "type": "CR Text Concatenate",
+            "pos": [
+              555.3234182733335,
+              911.1848999353671
+            ],
+            "size": [
+              270,
+              78
+            ],
+            "flags": {},
+            "order": 9,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "text1",
+                "name": "text1",
+                "shape": 7,
+                "type": "STRING",
+                "link": 539
+              },
+              {
+                "localized_name": "text2",
+                "name": "text2",
+                "shape": 7,
+                "type": "STRING",
+                "link": 538
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "*",
+                "links": [
+                  540,
+                  545
+                ]
+              },
+              {
+                "localized_name": "show_help",
+                "name": "show_help",
+                "type": "STRING",
+                "links": []
+              }
+            ],
+            "title": "Concatenate regions + prompt",
+            "properties": {
+              "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+              "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+              "Node name for S&R": "CR Text Concatenate"
+            },
+            "widgets_values": [
+              ","
+            ],
+            "widgets_values_named": {
+              "separator": ","
+            }
+          },
+          {
+            "id": 207,
+            "type": "ShowText|pysssss",
+            "pos": [
+              888.6505700324086,
+              1002.809501795492
+            ],
+            "size": [
+              459.71065192466494,
+              195.20060698237603
+            ],
+            "flags": {},
+            "order": 10,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "text",
+                "name": "text",
+                "type": "STRING",
+                "link": 540
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "shape": 6,
+                "type": "STRING",
+                "links": []
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-custom-scripts",
+              "ver": "609f3afaa74b2f88ef9ce8d939626065e3247469",
+              "Node name for S&R": "ShowText|pysssss"
+            },
+            "widgets_values": [
+              "masterpiece, best quality, amazing quality, 2girls, side-by-side,\n(huge hips:1.95), (thick thighs:1.5), narrow waist, curvy hips, muscular female, \nhighleg thong, thong, covered pussy, lingerie, lace lingerie, bra,\nlooking at viewer, parted lips, seductive gaze, smile,\nspeech bubble, \"Like what you see, Goku?\" written on speech bubble,,B0RUK0_NS, hair between eyes, hair down, long hair, blonde hair, facial mark, whisker markings, blue eyes,(official style:1.45), huge breasts,S4R4D4_NS, swept bangs, black eyes, black hair, short hair,(official style:1.45), back, huge ass, thick ass"
+            ],
+            "widgets_values_named": {
+              "text_0": "masterpiece, best quality, amazing quality, 2girls, side-by-side,\n(huge hips:1.95), (thick thighs:1.5), narrow waist, curvy hips, muscular female, \nhighleg thong, thong, covered pussy, lingerie, lace lingerie, bra,\nlooking at viewer, parted lips, seductive gaze, smile,\nspeech bubble, \"Like what you see, Goku?\" written on speech bubble,,B0RUK0_NS, hair between eyes, hair down, long hair, blonde hair, facial mark, whisker markings, blue eyes,(official style:1.45), huge breasts,S4R4D4_NS, swept bangs, black eyes, black hair, short hair,(official style:1.45), back, huge ass, thick ass"
             }
           }
         ],
@@ -3677,6 +3789,22 @@
             "type": "CONDITIONING"
           },
           {
+            "id": 499,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 72,
+            "target_slot": 8,
+            "type": "STRING"
+          },
+          {
+            "id": 500,
+            "origin_id": -10,
+            "origin_slot": 8,
+            "target_id": 74,
+            "target_slot": 8,
+            "type": "STRING"
+          },
+          {
             "id": 122,
             "origin_id": -10,
             "origin_slot": 15,
@@ -3709,20 +3837,84 @@
             "type": "INT"
           },
           {
-            "id": 499,
+            "id": 532,
             "origin_id": -10,
-            "origin_slot": 4,
-            "target_id": 72,
-            "target_slot": 8,
+            "origin_slot": 8,
+            "target_id": 203,
+            "target_slot": 0,
             "type": "STRING"
           },
           {
-            "id": 500,
+            "id": 533,
             "origin_id": -10,
-            "origin_slot": 8,
-            "target_id": 74,
-            "target_slot": 8,
+            "origin_slot": 7,
+            "target_id": 203,
+            "target_slot": 1,
             "type": "STRING"
+          },
+          {
+            "id": 534,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 204,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 535,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 204,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 536,
+            "origin_id": 204,
+            "origin_slot": 0,
+            "target_id": 205,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 537,
+            "origin_id": 203,
+            "origin_slot": 0,
+            "target_id": 205,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 538,
+            "origin_id": 205,
+            "origin_slot": 0,
+            "target_id": 206,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 539,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 206,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 540,
+            "origin_id": 206,
+            "origin_slot": 0,
+            "target_id": 207,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 545,
+            "origin_id": 206,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "*"
           }
         ],
         "extra": {}
@@ -3732,8 +3924,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 55,
-          "lastNodeId": 202,
-          "lastLinkId": 531,
+          "lastNodeId": 207,
+          "lastLinkId": 545,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3845,7 +4037,7 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "nombre_clip",
+                "localized_name": "clip_name",
                 "name": "clip_name",
                 "type": "COMBO",
                 "widget": {
@@ -3854,7 +4046,7 @@
                 "link": 258
               },
               {
-                "localized_name": "tipo",
+                "localized_name": "type",
                 "name": "type",
                 "type": "COMBO",
                 "widget": {
@@ -3921,7 +4113,7 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "nombre_vae",
+                "localized_name": "vae_name",
                 "name": "vae_name",
                 "type": "COMBO",
                 "widget": {
@@ -4017,8 +4209,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 55,
-          "lastNodeId": 202,
-          "lastLinkId": 531,
+          "lastNodeId": 207,
+          "lastLinkId": 545,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4164,7 +4356,7 @@
               46
             ],
             "flags": {},
-            "order": 3,
+            "order": 2,
             "mode": 0,
             "inputs": [
               {
@@ -4176,7 +4368,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "CADENA",
+                "localized_name": "STRING",
                 "name": "STRING",
                 "type": "STRING",
                 "links": [
@@ -4191,10 +4383,10 @@
               }
             ],
             "properties": {
-              "aux_id": "Suzie1/ComfyUI_Comfyroll_CustomNodes",
+              "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
               "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
               "Node name for S&R": "CR Integer To String",
-              "cnr_id": "ComfyUI_Comfyroll_CustomNodes"
+              "aux_id": "Suzie1/ComfyUI_Comfyroll_CustomNodes"
             }
           },
           {
@@ -4209,7 +4401,7 @@
               200.56896310191632
             ],
             "flags": {},
-            "order": 4,
+            "order": 3,
             "mode": 0,
             "inputs": [
               {
@@ -4221,7 +4413,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "CADENA",
+                "localized_name": "STRING",
                 "name": "STRING",
                 "shape": 6,
                 "type": "STRING",
@@ -4229,16 +4421,16 @@
               }
             ],
             "properties": {
-              "aux_id": "pythongosssss/ComfyUI-Custom-Scripts",
+              "cnr_id": "comfyui-custom-scripts",
               "ver": "609f3afaa74b2f88ef9ce8d939626065e3247469",
               "Node name for S&R": "ShowText|pysssss",
-              "cnr_id": "comfyui-custom-scripts"
+              "aux_id": "pythongosssss/ComfyUI-Custom-Scripts"
             },
             "widgets_values": [
-              "448"
+              "576"
             ],
             "widgets_values_named": {
-              "text_0": "448"
+              "text_0": "576"
             }
           },
           {
@@ -4253,7 +4445,7 @@
               282.448108672118
             ],
             "flags": {},
-            "order": 2,
+            "order": 1,
             "mode": 0,
             "inputs": [
               {
@@ -4279,13 +4471,13 @@
             ],
             "outputs": [
               {
-                "localized_name": "FLOTANTE",
+                "localized_name": "FLOAT",
                 "name": "FLOAT",
                 "type": "FLOAT",
                 "links": null
               },
               {
-                "localized_name": "ENTERO",
+                "localized_name": "INT",
                 "name": "INT",
                 "type": "INT",
                 "links": [
@@ -4329,7 +4521,7 @@
             "inputs": [],
             "outputs": [
               {
-                "localized_name": "ENTERO",
+                "localized_name": "INT",
                 "name": "INT",
                 "type": "INT",
                 "links": [
@@ -4364,7 +4556,7 @@
               282.2430819265478
             ],
             "flags": {},
-            "order": 1,
+            "order": 4,
             "mode": 0,
             "inputs": [
               {
@@ -4450,10 +4642,10 @@
               }
             ],
             "properties": {
-              "aux_id": "Suzie1/ComfyUI_Comfyroll_CustomNodes",
+              "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
               "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
               "Node name for S&R": "CR SDXL Aspect Ratio",
-              "cnr_id": "ComfyUI_Comfyroll_CustomNodes"
+              "aux_id": "Suzie1/ComfyUI_Comfyroll_CustomNodes"
             },
             "widgets_values": [
               1024,
@@ -4516,14 +4708,6 @@
             "type": "INT"
           },
           {
-            "id": 524,
-            "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 200,
-            "target_slot": 3,
-            "type": "INT"
-          },
-          {
             "id": 525,
             "origin_id": -10,
             "origin_slot": 3,
@@ -4556,6 +4740,14 @@
             "type": "LATENT"
           },
           {
+            "id": 524,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 200,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
             "id": 530,
             "origin_id": 200,
             "origin_slot": 0,
@@ -4579,8 +4771,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 55,
-          "lastNodeId": 202,
-          "lastLinkId": 531,
+          "lastNodeId": 207,
+          "lastLinkId": 545,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4896,31 +5088,31 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "modelo",
+                "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
                 "link": 306
               },
               {
-                "localized_name": "positivo",
+                "localized_name": "positive",
                 "name": "positive",
                 "type": "CONDITIONING",
                 "link": 307
               },
               {
-                "localized_name": "negativo",
+                "localized_name": "negative",
                 "name": "negative",
                 "type": "CONDITIONING",
                 "link": 308
               },
               {
-                "localized_name": "imagen_latente",
+                "localized_name": "latent_image",
                 "name": "latent_image",
                 "type": "LATENT",
                 "link": 309
               },
               {
-                "localized_name": "semilla",
+                "localized_name": "seed",
                 "name": "seed",
                 "type": "INT",
                 "widget": {
@@ -4929,7 +5121,7 @@
                 "link": 310
               },
               {
-                "localized_name": "pasos",
+                "localized_name": "steps",
                 "name": "steps",
                 "type": "INT",
                 "widget": {
@@ -4947,7 +5139,7 @@
                 "link": 312
               },
               {
-                "localized_name": "nombre_muestreador",
+                "localized_name": "sampler_name",
                 "name": "sampler_name",
                 "type": "COMBO",
                 "widget": {
@@ -4956,7 +5148,7 @@
                 "link": 313
               },
               {
-                "localized_name": "programador",
+                "localized_name": "scheduler",
                 "name": "scheduler",
                 "type": "COMBO",
                 "widget": {
@@ -4965,7 +5157,7 @@
                 "link": 314
               },
               {
-                "localized_name": "deshacer_ruido",
+                "localized_name": "denoise",
                 "name": "denoise",
                 "type": "FLOAT",
                 "widget": {
@@ -4976,7 +5168,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "LATENTE",
+                "localized_name": "LATENT",
                 "name": "LATENT",
                 "type": "LATENT",
                 "links": [
@@ -5024,31 +5216,31 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "modelo",
+                "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
                 "link": 328
               },
               {
-                "localized_name": "positivo",
+                "localized_name": "positive",
                 "name": "positive",
                 "type": "CONDITIONING",
                 "link": 325
               },
               {
-                "localized_name": "negativo",
+                "localized_name": "negative",
                 "name": "negative",
                 "type": "CONDITIONING",
                 "link": 326
               },
               {
-                "localized_name": "imagen_latente",
+                "localized_name": "latent_image",
                 "name": "latent_image",
                 "type": "LATENT",
                 "link": 318
               },
               {
-                "localized_name": "semilla",
+                "localized_name": "seed",
                 "name": "seed",
                 "type": "INT",
                 "widget": {
@@ -5057,7 +5249,7 @@
                 "link": 319
               },
               {
-                "localized_name": "pasos",
+                "localized_name": "steps",
                 "name": "steps",
                 "type": "INT",
                 "widget": {
@@ -5075,7 +5267,7 @@
                 "link": 323
               },
               {
-                "localized_name": "nombre_muestreador",
+                "localized_name": "sampler_name",
                 "name": "sampler_name",
                 "type": "COMBO",
                 "widget": {
@@ -5084,7 +5276,7 @@
                 "link": 320
               },
               {
-                "localized_name": "programador",
+                "localized_name": "scheduler",
                 "name": "scheduler",
                 "type": "COMBO",
                 "widget": {
@@ -5093,7 +5285,7 @@
                 "link": 321
               },
               {
-                "localized_name": "deshacer_ruido",
+                "localized_name": "denoise",
                 "name": "denoise",
                 "type": "FLOAT",
                 "widget": {
@@ -5104,7 +5296,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "LATENTE",
+                "localized_name": "LATENT",
                 "name": "LATENT",
                 "type": "LATENT",
                 "links": [
@@ -5153,7 +5345,7 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "muestras",
+                "localized_name": "samples",
                 "name": "samples",
                 "type": "LATENT",
                 "link": 327
@@ -5167,7 +5359,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "IMAGEN",
+                "localized_name": "IMAGE",
                 "name": "IMAGE",
                 "type": "IMAGE",
                 "links": [
@@ -5311,10 +5503,10 @@
               }
             ],
             "properties": {
-              "aux_id": "alexopus/ComfyUI-Image-Saver",
+              "cnr_id": "comfyui-image-saver",
               "ver": "1d2df13cfca0364fa28be3d40484cbeed33305ac",
               "Node name for S&R": "Input Parameters (Image Saver)",
-              "cnr_id": "comfyui-image-saver"
+              "aux_id": "alexopus/ComfyUI-Image-Saver"
             },
             "widgets_values": [
               496965263589873,
@@ -5628,8 +5820,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 55,
-          "lastNodeId": 202,
-          "lastLinkId": 531,
+          "lastNodeId": 207,
+          "lastLinkId": 545,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -5735,7 +5927,7 @@
                 "link": 251
               },
               {
-                "localized_name": "texto",
+                "localized_name": "text",
                 "name": "text",
                 "type": "STRING",
                 "widget": {
@@ -5746,7 +5938,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "ACONDICIONAMIENTO",
+                "localized_name": "CONDITIONING",
                 "name": "CONDITIONING",
                 "type": "CONDITIONING",
                 "links": [
@@ -5785,7 +5977,7 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "valor",
+                "localized_name": "value",
                 "name": "value",
                 "type": "STRING",
                 "widget": {
@@ -5796,7 +5988,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "CADENA",
+                "localized_name": "STRING",
                 "name": "STRING",
                 "type": "STRING",
                 "links": [
@@ -5871,8 +6063,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 55,
-          "lastNodeId": 202,
-          "lastLinkId": 531,
+          "lastNodeId": 207,
+          "lastLinkId": 545,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -5958,7 +6150,7 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "valor",
+                "localized_name": "value",
                 "name": "value",
                 "type": "STRING",
                 "widget": {
@@ -5969,7 +6161,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "CADENA",
+                "localized_name": "STRING",
                 "name": "STRING",
                 "type": "STRING",
                 "links": [
@@ -6008,7 +6200,7 @@
             "mode": 0,
             "inputs": [
               {
-                "localized_name": "valor",
+                "localized_name": "value",
                 "name": "value",
                 "type": "STRING",
                 "widget": {
@@ -6019,7 +6211,7 @@
             ],
             "outputs": [
               {
-                "localized_name": "CADENA",
+                "localized_name": "STRING",
                 "name": "STRING",
                 "type": "STRING",
                 "links": [
@@ -6089,9 +6281,10 @@
               }
             ],
             "properties": {
-              "aux_id": "Suzie1/ComfyUI_Comfyroll_CustomNodes",
+              "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
               "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
-              "Node name for S&R": "CR Text Concatenate"
+              "Node name for S&R": "CR Text Concatenate",
+              "aux_id": "Suzie1/ComfyUI_Comfyroll_CustomNodes"
             },
             "widgets_values": [
               ", "
@@ -6152,10 +6345,10 @@
   "extra": {
     "frontendVersion": "1.53.6",
     "ds": {
-      "scale": 0.5716337941016028,
+      "scale": 0.7162534786051055,
       "offset": [
-        2497.213979045202,
-        -303.3813624619868
+        3241.0320128453645,
+        -62.36296471796452
       ]
     }
   },
