@@ -1,8 +1,8 @@
 {
   "id": "6532d4fd-8fff-4bab-a497-dd0e41c94c15",
   "revision": 0,
-  "last_node_id": 203,
-  "last_link_id": 599,
+  "last_node_id": 204,
+  "last_link_id": 601,
   "nodes": [
     {
       "id": 140,
@@ -16,7 +16,7 @@
         248
       ],
       "flags": {},
-      "order": 21,
+      "order": 22,
       "mode": 4,
       "inputs": [
         {
@@ -122,7 +122,7 @@
         651.046875
       ],
       "flags": {},
-      "order": 20,
+      "order": 21,
       "mode": 4,
       "inputs": [
         {
@@ -151,12 +151,12 @@
         "previewExposures": []
       },
       "widgets_values": [
-        940795499667994,
+        936057857207911,
         "bbox/hand_yolov8s.pt",
         "[CONCAT] hand, perfect hands"
       ],
       "widgets_values_named": {
-        "seed": 940795499667994,
+        "seed": 936057857207911,
         "model_name": "bbox/hand_yolov8s.pt",
         "wildcard": "[CONCAT] hand, perfect hands"
       }
@@ -185,8 +185,7 @@
         "text": "| Low-Res     | High-Res    |\n|-------------|-------------|\n| 1024 x 1024 | 1536 x 1536 |\n|  896 x 1152 | 1152 x 1536 |\n|  832 x 1216 | 1024 x 1536 |\n| 1344 x  768 | 1536 x  864 |"
       },
       "color": "#432",
-      "bgcolor": "#653",
-      "shape": "default"
+      "bgcolor": "#653"
     },
     {
       "id": 117,
@@ -214,8 +213,7 @@
         "text": "💡 Lighting            Tag\nCinematic               cinematic lighting\nHigh Contrast           dramatic lighting\nAtmospheric Rays        volumetric lighting\nCyberpunk / Glow        neon lighting\nRear Light              backlighting\nEdge Light              rim lighting\nSunrise / Sunset        golden hour\nTwilight                blue hour\nNighttime               moonlight\nHard Sun                direct sunlight\nStudio Setup            studio lighting\nSoft / Diffuse          soft lighting\nStrong / Direct         hard lighting\n\n🎨 Style & Medium      Tag\nArtistic / Clean        illustration\nJapanese Animation      anime\nPromo Art               anime key visual\nCamera Realism          photograph\nHigh Realism            photorealistic\nDigital Paint           concept art\nCanvas Oil              oil painting\nSoft Paint              watercolor\n3D Model                3d render\nWestern Comic           comic book\n\n📷 Composition & Shot  Tag\nFace & Head             portrait\nTight / Detail          close-up\nWaist Up                medium shot\nThighs Up               cowboy shot\nHead to Toe             full body\nHigh Angle              from above\nLow Angle               from below\nTilted / Dynamic        dynamic angle\nUneasy Tilt             dutch angle\nBroad View              wide angle\nFull Setting            establishing shot\nBlurry BG / Bokeh       depth of field\n\n🌈 Color & Palette     Tag\nHigh Saturation         vibrant\nSoft & Light            pastel colors\nSingle Color            monochrome\nBlack & White           greyscale\nReds / Yellows          warm colors\nBlues / Purples         cool colors\nCinematic Tint          color grading"
       },
       "color": "#432",
-      "bgcolor": "#653",
-      "shape": "default"
+      "bgcolor": "#653"
     },
     {
       "id": 134,
@@ -229,7 +227,7 @@
         78
       ],
       "flags": {},
-      "order": 16,
+      "order": 17,
       "mode": 0,
       "inputs": [
         {
@@ -277,7 +275,7 @@
         666
       ],
       "flags": {},
-      "order": 17,
+      "order": 18,
       "mode": 0,
       "inputs": [
         {
@@ -440,7 +438,7 @@
         659.90625
       ],
       "flags": {},
-      "order": 22,
+      "order": 23,
       "mode": 0,
       "inputs": [
         {
@@ -529,7 +527,7 @@
         657.8125
       ],
       "flags": {},
-      "order": 19,
+      "order": 20,
       "mode": 4,
       "inputs": [
         {
@@ -567,12 +565,12 @@
         "previewExposures": []
       },
       "widgets_values": [
-        571392510070887,
+        1064709877839678,
         "bbox/face_yolov8n.pt",
         "[CONCAT] {face|face,detailed face, perfect eyes, detailed eyes}"
       ],
       "widgets_values_named": {
-        "seed": 571392510070887,
+        "seed": 1064709877839678,
         "model_name": "bbox/face_yolov8n.pt",
         "wildcard": "[CONCAT] {face|face,detailed face, perfect eyes, detailed eyes}"
       }
@@ -640,10 +638,10 @@
       ],
       "size": [
         310.42972211673623,
-        656.5180516753658
+        402.3686135562409
       ],
       "flags": {},
-      "order": 15,
+      "order": 16,
       "mode": 0,
       "inputs": [
         {
@@ -670,6 +668,14 @@
           "name": "vae",
           "type": "VAE",
           "link": 487
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 600
         },
         {
           "label": "steps 2nd sampler",
@@ -756,7 +762,7 @@
         "previewExposures": []
       },
       "widgets_values": [
-        1045316396820140,
+        957623920064307,
         32,
         4,
         "euler_ancestral",
@@ -767,7 +773,7 @@
         0.2
       ],
       "widgets_values_named": {
-        "seed": 1045316396820140,
+        "seed": 957623920064307,
         "steps": 32,
         "cfg": 4,
         "sampler": "euler_ancestral",
@@ -790,7 +796,7 @@
         657.7889426315622
       ],
       "flags": {},
-      "order": 18,
+      "order": 19,
       "mode": 0,
       "inputs": [
         {
@@ -967,7 +973,7 @@
         659.7277006965795
       ],
       "flags": {},
-      "order": 23,
+      "order": 24,
       "mode": 0,
       "inputs": [
         {
@@ -1115,7 +1121,6 @@
           "name": "CLIP",
           "type": "CLIP",
           "links": [
-            554,
             557
           ]
         },
@@ -1142,7 +1147,7 @@
         "previewExposures": []
       },
       "widgets_values": [
-        "An_RDBT-v1.0.safetensors",
+        "Civitai/animaCustom_v14.safetensors",
         "default",
         "qwen_3_06b_base.safetensors",
         "stable_diffusion",
@@ -1150,7 +1155,7 @@
         "qwen_image_vae.safetensors"
       ],
       "widgets_values_named": {
-        "unet_name": "An_RDBT-v1.0.safetensors",
+        "unet_name": "Civitai/animaCustom_v14.safetensors",
         "weight_dtype": "default",
         "clip_name": "qwen_3_06b_base.safetensors",
         "type": "stable_diffusion",
@@ -1162,15 +1167,15 @@
       "id": 190,
       "type": "LoraLoader",
       "pos": [
-        1695.1524818218195,
-        275.6485266158556
+        1700.2490628148232,
+        234.87587867183004
       ],
       "size": [
         270,
         126
       ],
       "flags": {
-        "collapsed": true
+        "collapsed": false
       },
       "order": 11,
       "mode": 4,
@@ -1223,7 +1228,8 @@
           "type": "CLIP",
           "links": [
             559,
-            560
+            560,
+            601
           ]
         }
       ],
@@ -1247,8 +1253,8 @@
       "id": 192,
       "type": "CR String To Combo",
       "pos": [
-        1744.6145506966168,
-        230.13814273680597
+        1742.9156903656162,
+        158.78600883476142
       ],
       "size": [
         197.5162109375,
@@ -1296,13 +1302,13 @@
         166.7483271134421
       ],
       "flags": {},
-      "order": 8,
+      "order": 14,
       "mode": 0,
       "inputs": [
         {
           "name": "clip",
           "type": "CLIP",
-          "link": 554
+          "link": 601
         },
         {
           "label": "Negative prompt",
@@ -1375,10 +1381,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "(illustration), official style, masterpiece, best quality, amazing quality, highres, (shiny skin:1.5), dramatic lighting"
+        "masterpiece, best quality, amazing quality, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), anime coloring, highres, anime screenshot, dramatic lighting, intricate details, absurdres, depth, shiny skin"
       ],
       "widgets_values_named": {
-        "value": "(illustration), official style, masterpiece, best quality, amazing quality, highres, (shiny skin:1.5), dramatic lighting"
+        "value": "masterpiece, best quality, amazing quality, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), anime coloring, highres, anime screenshot, dramatic lighting, intricate details, absurdres, depth, shiny skin"
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -1394,7 +1400,9 @@
         372.745083320047,
         357.95908872380005
       ],
-      "flags": {},
+      "flags": {
+        "collapsed": false
+      },
       "order": 6,
       "mode": 4,
       "inputs": [],
@@ -1479,6 +1487,8 @@
       ],
       "title": "Edit triggers",
       "properties": {
+        "aux_id": "vergil-sparda0701/ComfyUI-EditableShowText",
+        "ver": "4817626c46aa75243a6ef9b0fc640463ba5fdb94",
         "Node name for S&R": "EditableShowText"
       },
       "widgets_values": [
@@ -1532,7 +1542,7 @@
         283.25650317032483
       ],
       "flags": {},
-      "order": 14,
+      "order": 15,
       "mode": 0,
       "inputs": [
         {
@@ -1588,10 +1598,10 @@
         "previewExposures": []
       },
       "widgets_values": [
-        "cammy white, blonde hair, short hair, blue eyes, scar on face, ahoge, huge ahoge,\n1girl, \nhuge breasts, muscular female, toned female, huge hips, curvy hips, thick thighs, narrow waist, abs, navel, lips, red lips, parted lips,\ndress, strapless dress, black dress, short dress, cleavage, covered navel, jacket, crop jacket, white jacket, open jacket, heels, white heels,\nroom, bedroom, mirror, holding, cellphone, holding cellphone, knee up,  sitting, chair,\nlooking at viewer, smile, seductive gaze, mirror selfie, pantyshot, no panties, \nspeech bubble, \"I'm ready for you, goku\" written on speech bubble"
+        "1girl, huge breasts, huge hips, thick thighs, curvy hips, narrow waist, shihouin yoruichi, cat ears, lingerie, white lingerie, corset, garter straps, thigh highs, garter belt, muscular female, abs, obliques, toned thighs, micro thong, pussy lips, thong tucked in pussy lips"
       ],
       "widgets_values_named": {
-        "value": "cammy white, blonde hair, short hair, blue eyes, scar on face, ahoge, huge ahoge,\n1girl, \nhuge breasts, muscular female, toned female, huge hips, curvy hips, thick thighs, narrow waist, abs, navel, lips, red lips, parted lips,\ndress, strapless dress, black dress, short dress, cleavage, covered navel, jacket, crop jacket, white jacket, open jacket, heels, white heels,\nroom, bedroom, mirror, holding, cellphone, holding cellphone, knee up,  sitting, chair,\nlooking at viewer, smile, seductive gaze, mirror selfie, pantyshot, no panties, \nspeech bubble, \"I'm ready for you, goku\" written on speech bubble"
+        "value": "1girl, huge breasts, huge hips, thick thighs, curvy hips, narrow waist, shihouin yoruichi, cat ears, lingerie, white lingerie, corset, garter straps, thigh highs, garter belt, muscular female, abs, obliques, toned thighs, micro thong, pussy lips, thong tucked in pussy lips"
       },
       "color": "#232",
       "bgcolor": "#353"
@@ -1652,6 +1662,46 @@
         "on_true": "",
         "on_false": "",
         "boolean": false
+      }
+    },
+    {
+      "id": 204,
+      "type": "Seed Generator (Image Saver)",
+      "pos": [
+        2482.401450806014,
+        460.4564491487586
+      ],
+      "size": [
+        312.6161901212489,
+        202.4952979079219
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            600
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-image-saver",
+        "ver": "b4b349e553d0f43713fa6914708b70b296392f73",
+        "Node name for S&R": "Seed Generator (Image Saver)"
+      },
+      "widgets_values": [
+        678592714647779,
+        "randomize",
+        0
+      ],
+      "widgets_values_named": {
+        "seed": 678592714647779,
+        "control_after_generate": "randomize",
+        "increment": 0
       }
     }
   ],
@@ -1921,14 +1971,6 @@
       "MODEL"
     ],
     [
-      554,
-      174,
-      1,
-      176,
-      0,
-      "CLIP"
-    ],
-    [
       556,
       174,
       2,
@@ -2031,6 +2073,22 @@
       198,
       0,
       "STRING"
+    ],
+    [
+      600,
+      204,
+      0,
+      181,
+      5,
+      "INT"
+    ],
+    [
+      601,
+      190,
+      1,
+      176,
+      0,
+      "CLIP"
     ]
   ],
   "groups": [
@@ -2198,8 +2256,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2402,8 +2460,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2667,8 +2725,7 @@
               "tiled_decode": false
             },
             "color": "#223",
-            "bgcolor": "#335",
-            "shape": "default"
+            "bgcolor": "#335"
           },
           {
             "id": 129,
@@ -2727,8 +2784,7 @@
               "model_name": "bbox/face_yolov8n_v2.pt"
             },
             "color": "#323",
-            "bgcolor": "#535",
-            "shape": "default"
+            "bgcolor": "#535"
           },
           {
             "id": 133,
@@ -2854,8 +2910,7 @@
               "Select to add Wildcard": "Select Wildcard 🟢 Full Cache"
             },
             "color": "#223",
-            "bgcolor": "#335",
-            "shape": "default"
+            "bgcolor": "#335"
           }
         ],
         "groups": [],
@@ -2901,14 +2956,6 @@
             "type": "IMAGE"
           },
           {
-            "id": 359,
-            "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 132,
-            "target_slot": 3,
-            "type": "INT"
-          },
-          {
             "id": 435,
             "origin_id": -10,
             "origin_slot": 3,
@@ -2923,6 +2970,14 @@
             "target_id": 133,
             "target_slot": 10,
             "type": "STRING"
+          },
+          {
+            "id": 359,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 132,
+            "target_slot": 3,
+            "type": "INT"
           }
         ],
         "extra": {}
@@ -2932,8 +2987,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3102,8 +3157,7 @@
               "strength": 1
             },
             "color": "#323",
-            "bgcolor": "#535",
-            "shape": "default"
+            "bgcolor": "#535"
           },
           {
             "id": 126,
@@ -3205,8 +3259,7 @@
               "wildcard": "",
               "Select to add LoRA": "Select the LoRA to add to the text",
               "Select to add Wildcard": "Select Wildcard 🟢 Full Cache"
-            },
-            "shape": "default"
+            }
           },
           {
             "id": 127,
@@ -3265,8 +3318,7 @@
               "model_name": "bbox/face_yolov8n_v2.pt"
             },
             "color": "#323",
-            "bgcolor": "#535",
-            "shape": "default"
+            "bgcolor": "#535"
           },
           {
             "id": 125,
@@ -3499,8 +3551,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3764,8 +3816,7 @@
               "tiled_decode": false
             },
             "color": "#223",
-            "bgcolor": "#335",
-            "shape": "default"
+            "bgcolor": "#335"
           },
           {
             "id": 130,
@@ -3821,8 +3872,7 @@
               "model_name": "bbox/hand_yolov8s.pt"
             },
             "color": "#323",
-            "bgcolor": "#535",
-            "shape": "default"
+            "bgcolor": "#535"
           },
           {
             "id": 131,
@@ -3947,8 +3997,7 @@
               "Select to add Wildcard": "Select Wildcard 🟢 Full Cache"
             },
             "color": "#223",
-            "bgcolor": "#335",
-            "shape": "default"
+            "bgcolor": "#335"
           }
         ],
         "groups": [],
@@ -3994,14 +4043,6 @@
             "type": "IMAGE"
           },
           {
-            "id": 370,
-            "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 138,
-            "target_slot": 3,
-            "type": "INT"
-          },
-          {
             "id": 437,
             "origin_id": -10,
             "origin_slot": 3,
@@ -4016,6 +4057,14 @@
             "target_id": 131,
             "target_slot": 10,
             "type": "STRING"
+          },
+          {
+            "id": 370,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 138,
+            "target_slot": 3,
+            "type": "INT"
           }
         ],
         "extra": {}
@@ -4025,8 +4074,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4317,8 +4366,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4756,8 +4805,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4999,8 +5048,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -5421,8 +5470,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 51,
-          "lastNodeId": 203,
-          "lastLinkId": 599,
+          "lastNodeId": 204,
+          "lastLinkId": 601,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -6473,23 +6522,31 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.52.7",
+    "frontendVersion": "1.53.6",
     "linearData": {
       "inputs": [],
       "outputs": []
     },
     "ds": {
-      "scale": 1.1470731668987242,
+      "scale": 1.2807323642828927,
       "offset": [
-        -1412.0697246282957,
-        -224.63740692412657
+        -1562.557017679405,
+        204.87008904248094
       ]
+    }
+  },
+  "extensions": {
+    "seed_widgets": {
+      "159": 0,
+      "161": 0,
+      "181": 0
     }
   },
   "version": 0.4,
   "seed_widgets": {
     "159": 0,
     "161": 0,
-    "181": 0
+    "181": 0,
+    "204": 0
   }
 }
