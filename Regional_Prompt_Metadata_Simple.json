@@ -1,8 +1,8 @@
 {
   "id": "cfa727c2-7ec3-466f-99d4-1aa573c06299",
   "revision": 0,
-  "last_node_id": 106,
-  "last_link_id": 232,
+  "last_node_id": 111,
+  "last_link_id": 248,
   "nodes": [
     {
       "id": 62,
@@ -214,13 +214,13 @@
         }
       ],
       "widgets_values": [
-        "drive/Dragon_Ball/Panchy_DB_Anima.safetensors",
+        "drive/Dandadan/Seiko_DDD_Anima.safetensors",
         1,
         1,
         null
       ],
       "widgets_values_named": {
-        "lora_name": "drive/Dragon_Ball/Panchy_DB_Anima.safetensors",
+        "lora_name": "drive/Dandadan/Seiko_DDD_Anima.safetensors",
         "strength_model": 1,
         "strength_clip": 1,
         "lora_preview_display": null
@@ -260,10 +260,10 @@
       ],
       "title": "Region 1 prompt",
       "widgets_values": [
-        "speech bubble with text: \"Wanna come with us, Goku?\".\nhuge breasts, \nfinger to mouth, tongue, tongue out, saliva, saliva drip, saliva trail, licking own finger, long tongue.\nlingerie, lace lingerie, bra, panties, garter belt, garter straps.\n"
+        "(speech bubble with text: \"Wanna come with us, Goku?\":1.45).\nhuge breasts, \n(finger to mouth:1.5), tongue, tongue out, saliva, saliva drip, saliva trail, licking own finger, long tongue.\nlingerie, lace lingerie, bra, panties, garter belt, garter straps.\nhair down, straight hair, parted bangs"
       ],
       "widgets_values_named": {
-        "value": "speech bubble with text: \"Wanna come with us, Goku?\".\nhuge breasts, \nfinger to mouth, tongue, tongue out, saliva, saliva drip, saliva trail, licking own finger, long tongue.\nlingerie, lace lingerie, bra, panties, garter belt, garter straps.\n"
+        "value": "(speech bubble with text: \"Wanna come with us, Goku?\":1.45).\nhuge breasts, \n(finger to mouth:1.5), tongue, tongue out, saliva, saliva drip, saliva trail, licking own finger, long tongue.\nlingerie, lace lingerie, bra, panties, garter belt, garter straps.\nhair down, straight hair, parted bangs"
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -320,13 +320,13 @@
         }
       ],
       "widgets_values": [
-        "drive/Sailor_Moon/Saeko_SM_Anima.safetensors",
+        "drive/Dandadan/Momo_DDD_Anima.safetensors",
         1,
         1,
         null
       ],
       "widgets_values_named": {
-        "lora_name": "drive/Sailor_Moon/Saeko_SM_Anima.safetensors",
+        "lora_name": "drive/Dandadan/Momo_DDD_Anima.safetensors",
         "strength_model": 1,
         "strength_clip": 1,
         "lora_preview_display": null
@@ -366,10 +366,10 @@
       ],
       "title": "Region 2 prompt",
       "widgets_values": [
-        "medium breasts, fellatio gesture, leaning foward, seductive gaze, open mouth, saliva.\nnightgown, black dress, sexy dress, see-through, micro dress, spaghetti straps"
+        "medium breasts, (fellatio gesture:1.5), seductive gaze, open mouth, saliva, hand to mouth.\nnightgown, black dress, sexy dress, see-through, micro dress, spaghetti straps"
       ],
       "widgets_values_named": {
-        "value": "medium breasts, fellatio gesture, leaning foward, seductive gaze, open mouth, saliva.\nnightgown, black dress, sexy dress, see-through, micro dress, spaghetti straps"
+        "value": "medium breasts, (fellatio gesture:1.5), seductive gaze, open mouth, saliva, hand to mouth.\nnightgown, black dress, sexy dress, see-through, micro dress, spaghetti straps"
       },
       "color": "#323",
       "bgcolor": "#535"
@@ -378,8 +378,8 @@
       "id": 92,
       "type": "Text Concatenate",
       "pos": [
-        647.0245080364706,
-        496.87715839416666
+        1037.1271709370417,
+        498.90827844254017
       ],
       "size": [
         270,
@@ -469,10 +469,10 @@
         }
       ],
       "widgets_values": [
-        "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, (flat anime style:1.7), flat colors. \nroom, bedroom, bed, window, curtains, sun, golden hour, light trail, sun rays, light rays, side lighting. \nshadowed body, half shadowed body, light shadows, shadows on left side.\n2girls, multiple girls, side-by-side.\nhuge hips, curvy hips, thick thighs, narrow waist, pink lips, lipstick.\nfrom front, on bed, kneeling, looking at viewer, smile, seductive smile, seductive gaze.\ndetailed face, detailed eyes, enchanting eyes, ultra-detailed eyes."
+        "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, (flat anime style:1.7), flat colors. \nroom, bedroom, bed, window, curtains, sun, golden hour, light trail, sun rays, light rays, side lighting. \nshadowed body, half shadowed body, light shadows, shadows on left side.\n2girls, multiple girls, side-by-side.\nhuge hips, curvy hips, thick thighs, narrow waist, pink lips, lipstick.\nfrom front, bed, standing, looking at viewer, smile, seductive smile, seductive gaze.\ndetailed face, detailed eyes, enchanting eyes, ultra-detailed eyes."
       ],
       "widgets_values_named": {
-        "value": "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, (flat anime style:1.7), flat colors. \nroom, bedroom, bed, window, curtains, sun, golden hour, light trail, sun rays, light rays, side lighting. \nshadowed body, half shadowed body, light shadows, shadows on left side.\n2girls, multiple girls, side-by-side.\nhuge hips, curvy hips, thick thighs, narrow waist, pink lips, lipstick.\nfrom front, on bed, kneeling, looking at viewer, smile, seductive smile, seductive gaze.\ndetailed face, detailed eyes, enchanting eyes, ultra-detailed eyes."
+        "value": "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, (flat anime style:1.7), flat colors. \nroom, bedroom, bed, window, curtains, sun, golden hour, light trail, sun rays, light rays, side lighting. \nshadowed body, half shadowed body, light shadows, shadows on left side.\n2girls, multiple girls, side-by-side.\nhuge hips, curvy hips, thick thighs, narrow waist, pink lips, lipstick.\nfrom front, bed, standing, looking at viewer, smile, seductive smile, seductive gaze.\ndetailed face, detailed eyes, enchanting eyes, ultra-detailed eyes."
       },
       "color": "#232",
       "bgcolor": "#353"
@@ -613,8 +613,8 @@
       "id": 94,
       "type": "Image Saver Metadata",
       "pos": [
-        947.2462342084428,
-        497.70984570716996
+        1339.2053520530292,
+        498.0755911295368
       ],
       "size": [
         272.33900503786697,
@@ -790,15 +790,15 @@
       "id": 99,
       "type": "Image Saver Simple",
       "pos": [
-        1252.5264549295382,
-        497.5711481232397
+        1640.7239156024827,
+        499.5481381375494
       ],
       "size": [
         302.3589362821142,
         695.4325068445669
       ],
       "flags": {},
-      "order": 22,
+      "order": 23,
       "mode": 0,
       "properties": {
         "aux_id": "alexopus/ComfyUI-Image-Saver",
@@ -810,7 +810,7 @@
         {
           "name": "images",
           "type": "IMAGE",
-          "link": 229
+          "link": 237
         },
         {
           "name": "metadata",
@@ -953,7 +953,8 @@
           "name": "VAE",
           "type": "VAE",
           "links": [
-            228
+            228,
+            244
           ]
         }
       ],
@@ -1069,7 +1070,7 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            229
+            248
           ]
         }
       ],
@@ -1276,8 +1277,8 @@
       "id": 97,
       "type": "Any to String (Image Saver)",
       "pos": [
-        655.4734731729855,
-        954.7586382105673
+        1061.2216045307919,
+        993.1446953263148
       ],
       "size": [
         221.8111328125,
@@ -1314,8 +1315,8 @@
       "id": 96,
       "type": "Any to String (Image Saver)",
       "pos": [
-        652.247180778274,
-        855.6047071096608
+        1061.2216045307919,
+        877.1446953263148
       ],
       "size": [
         221.8111328125,
@@ -1352,8 +1353,8 @@
       "id": 93,
       "type": "Text Concatenate",
       "pos": [
-        648.813035032505,
-        676.4261838230275
+        1038.915697933076,
+        678.4573038714013
       ],
       "size": [
         270,
@@ -1484,18 +1485,18 @@
         }
       ],
       "widgets_values": [
-        817895091373580,
+        862407123554286,
         "randomize",
-        16,
+        24,
         3.5,
         "res_multistep",
         "simple",
         1
       ],
       "widgets_values_named": {
-        "seed": 817895091373580,
+        "seed": 862407123554286,
         "control_after_generate": "randomize",
-        "steps": 16,
+        "steps": 24,
         "cfg": 3.5,
         "sampler": "res_multistep",
         "scheduler": "simple",
@@ -1566,6 +1567,93 @@
       ],
       "widgets_values_named": {
         "expression": "a / 2"
+      }
+    },
+    {
+      "id": 107,
+      "type": "easy hiresFix",
+      "pos": [
+        645.4887703094273,
+        498.90827844254017
+      ],
+      "size": [
+        357.18944767803123,
+        663.8900796898654
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "properties": {
+        "aux_id": "yolain/ComfyUI-Easy-Use",
+        "ver": "f552f400d00bd4d5f9b87fde72ec5759a7626a10",
+        "Node name for S&R": "easy hiresFix"
+      },
+      "inputs": [
+        {
+          "name": "pipe",
+          "shape": 7,
+          "type": "PIPE_LINE",
+          "link": null
+        },
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 248
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 244
+        }
+      ],
+      "outputs": [
+        {
+          "name": "pipe",
+          "type": "PIPE_LINE",
+          "links": []
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            237
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "4x_foolhardy_Remacri.safetensors",
+        true,
+        "nearest-exact",
+        "by percentage",
+        50,
+        1024,
+        1024,
+        1024,
+        "disabled",
+        "Preview",
+        0,
+        "ComfyUI"
+      ],
+      "widgets_values_named": {
+        "model_name": "4x_foolhardy_Remacri.safetensors",
+        "rescale_after_model": true,
+        "rescale_method": "nearest-exact",
+        "rescale": "by percentage",
+        "percent": 50,
+        "width": 1024,
+        "height": 1024,
+        "longer_side": 1024,
+        "crop": "disabled",
+        "image_output": "Preview",
+        "link_id": 0,
+        "save_prefix": "ComfyUI"
       }
     }
   ],
@@ -1691,14 +1779,6 @@
       "STRING"
     ],
     [
-      229,
-      105,
-      0,
-      99,
-      0,
-      "IMAGE"
-    ],
-    [
       89,
       62,
       0,
@@ -1712,62 +1792,6 @@
       0,
       75,
       0,
-      "STRING"
-    ],
-    [
-      158,
-      79,
-      3,
-      92,
-      0,
-      "STRING"
-    ],
-    [
-      159,
-      85,
-      0,
-      92,
-      1,
-      "STRING"
-    ],
-    [
-      160,
-      81,
-      3,
-      92,
-      2,
-      "STRING"
-    ],
-    [
-      161,
-      86,
-      0,
-      92,
-      3,
-      "STRING"
-    ],
-    [
-      180,
-      94,
-      0,
-      99,
-      1,
-      "METADATA"
-    ],
-    [
-      163,
-      77,
-      0,
-      93,
-      0,
-      "STRING"
-    ],
-    [
-      162,
-      92,
-      0,
-      93,
-      1,
       "STRING"
     ],
     [
@@ -1979,6 +2003,70 @@
       "FLOAT"
     ],
     [
+      231,
+      106,
+      1,
+      87,
+      15,
+      "INT"
+    ],
+    [
+      158,
+      79,
+      3,
+      92,
+      0,
+      "STRING"
+    ],
+    [
+      159,
+      85,
+      0,
+      92,
+      1,
+      "STRING"
+    ],
+    [
+      160,
+      81,
+      3,
+      92,
+      2,
+      "STRING"
+    ],
+    [
+      161,
+      86,
+      0,
+      92,
+      3,
+      "STRING"
+    ],
+    [
+      180,
+      94,
+      0,
+      99,
+      1,
+      "METADATA"
+    ],
+    [
+      163,
+      77,
+      0,
+      93,
+      0,
+      "STRING"
+    ],
+    [
+      162,
+      92,
+      0,
+      93,
+      1,
+      "STRING"
+    ],
+    [
       230,
       83,
       0,
@@ -1987,12 +2075,28 @@
       "INT"
     ],
     [
-      231,
-      106,
+      237,
+      107,
       1,
-      87,
-      15,
-      "INT"
+      99,
+      0,
+      "IMAGE"
+    ],
+    [
+      244,
+      63,
+      0,
+      107,
+      2,
+      "VAE"
+    ],
+    [
+      248,
+      105,
+      0,
+      107,
+      1,
+      "IMAGE"
     ]
   ],
   "groups": [
@@ -2060,10 +2164,10 @@
       "id": 6,
       "title": "Concatenate strings",
       "bounding": [
-        637.0245080364706,
-        426.87715839416666,
-        292.8986226044009,
-        776.072366539576
+        1027.1271709370417,
+        428.90827844254017,
+        292.33900503786697,
+        774.1272517144605
       ],
       "color": "#3f789e",
       "flags": {}
@@ -2072,8 +2176,8 @@
       "id": 7,
       "title": "Save metadata",
       "bounding": [
-        937.2462342084428,
-        427.70984570716996,
+        1329.2053520530292,
+        428.90827844254017,
         292.33900503786697,
         774.5053372399714
       ],
@@ -2084,10 +2188,22 @@
       "id": 8,
       "title": "Save Image",
       "bounding": [
-        1242.5264549295382,
-        427.5711481232397,
+        1630.7239156024827,
+        429.54813813754936,
         322.3589362821142,
         775.4325068445669
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 11,
+      "title": "HiresFix",
+      "bounding": [
+        638.5089102148022,
+        428.90827844254017,
+        379.89757648704585,
+        774.1272517144605
       ],
       "color": "#3f789e",
       "flags": {}
@@ -2099,9 +2215,9 @@
         "id": "52b4727f-3bd7-49c0-91c0-c3d45777177f",
         "version": 1,
         "state": {
-          "lastGroupId": 8,
-          "lastNodeId": 106,
-          "lastLinkId": 232,
+          "lastGroupId": 12,
+          "lastNodeId": 111,
+          "lastLinkId": 248,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3041,6 +3157,14 @@
             "type": "COMBO"
           },
           {
+            "id": 107,
+            "origin_id": 82,
+            "origin_slot": 0,
+            "target_id": 74,
+            "target_slot": 6,
+            "type": "COMBO"
+          },
+          {
             "id": 85,
             "origin_id": 72,
             "origin_slot": 0,
@@ -3055,14 +3179,6 @@
             "target_id": 74,
             "target_slot": 11,
             "type": "CONDITIONING"
-          },
-          {
-            "id": 107,
-            "origin_id": 82,
-            "origin_slot": 0,
-            "target_id": 74,
-            "target_slot": 6,
-            "type": "COMBO"
           },
           {
             "id": 84,
@@ -3303,9 +3419,9 @@
         "id": "01d6a9ac-3afa-4515-879d-ded4de85ed00",
         "version": 1,
         "state": {
-          "lastGroupId": 8,
-          "lastNodeId": 106,
-          "lastLinkId": 232,
+          "lastGroupId": 12,
+          "lastNodeId": 111,
+          "lastLinkId": 248,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3778,13 +3894,19 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.6941870234161799,
+      "scale": 0.5438669513709937,
       "offset": [
-        1141.4637540037654,
-        -319.00942345514716
+        1594.772938416287,
+        -131.3506530624187
       ]
     },
     "frontendVersion": "1.62.3"
+  },
+  "extensions": {
+    "seed_widgets": {
+      "91": 0,
+      "105": 0
+    }
   },
   "version": 0.4,
   "seed_widgets": {
