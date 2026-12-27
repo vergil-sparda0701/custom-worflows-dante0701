@@ -646,10 +646,10 @@
         }
       ],
       "widgets_values": [
-        "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, 3d render.\n1girl, solo.\nchun-li, hair bun, double bun, hair ribbon, white ribbon.\nlarge breasts, narrow waist, huge thighs, huge hips, muscular female.\nchina dress, black dress, sleeveless dress, spaghetti strap, black dress, yellow print, dragon printed dress, side slit, white fur stole, fluffy white fur shawl, fur draped over arms, hanfu, red lips, lipstick, shiny lips, eyeshadow, red eyeshadow.\nlooking at viewer, seductive gaze.\nstanding, holding, cup, champagne cup, hand on own hip, drinking from cup, looking down."
+        "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, 3d render.\n1girl, solo.\nchun-li, hair bun, double bun, hair ribbon, white ribbon.\nlarge breasts, narrow waist, huge thighs, huge hips, muscular female.\nchina dress, black dress, sleeveless dress, spaghetti strap, black dress, yellow print, dragon printed dress, side slit, white fur stole, fluffy white fur shawl, fur draped over arms, hanfu, red lips, lipstick, shiny lips, eyeshadow, red eyeshadow.\nlooking at viewer, seductive gaze.\nstanding, back, huge ass, thick ass, looking back, seductive smile, hand on own ass."
       ],
       "widgets_values_named": {
-        "value": "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, 3d render.\n1girl, solo.\nchun-li, hair bun, double bun, hair ribbon, white ribbon.\nlarge breasts, narrow waist, huge thighs, huge hips, muscular female.\nchina dress, black dress, sleeveless dress, spaghetti strap, black dress, yellow print, dragon printed dress, side slit, white fur stole, fluffy white fur shawl, fur draped over arms, hanfu, red lips, lipstick, shiny lips, eyeshadow, red eyeshadow.\nlooking at viewer, seductive gaze.\nstanding, holding, cup, champagne cup, hand on own hip, drinking from cup, looking down."
+        "value": "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, 3d render.\n1girl, solo.\nchun-li, hair bun, double bun, hair ribbon, white ribbon.\nlarge breasts, narrow waist, huge thighs, huge hips, muscular female.\nchina dress, black dress, sleeveless dress, spaghetti strap, black dress, yellow print, dragon printed dress, side slit, white fur stole, fluffy white fur shawl, fur draped over arms, hanfu, red lips, lipstick, shiny lips, eyeshadow, red eyeshadow.\nlooking at viewer, seductive gaze.\nstanding, back, huge ass, thick ass, looking back, seductive smile, hand on own ass."
       }
     },
     {
@@ -1003,7 +1003,7 @@
         1024,
         true,
         1024,
-        705722854225634,
+        244927751231910,
         "randomize",
         20,
         8,
@@ -1034,7 +1034,7 @@
         "guide_size": 1024,
         "guide_size_for": true,
         "max_size": 1024,
-        "seed": 705722854225634,
+        "seed": 244927751231910,
         "control_after_generate": "randomize",
         "steps": 20,
         "cfg": 8,
@@ -1761,10 +1761,10 @@
         }
       ],
       "widgets_values": [
-        "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs, extra fingers, (extra digits:1.5)"
+        "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs, extra fingers, (extra digits:1.5), (missing fingers:1.5)"
       ],
       "widgets_values_named": {
-        "value": "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs, extra fingers, (extra digits:1.5)"
+        "value": "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs, extra fingers, (extra digits:1.5), (missing fingers:1.5)"
       }
     },
     {
@@ -2448,8 +2448,8 @@
     "ds": {
       "scale": 1.1697229388875185,
       "offset": [
-        1217.3138226305603,
-        159.50966073461612
+        1084.8037590230442,
+        -35.40828992940522
       ]
     },
     "frontendVersion": "1.62.3",
