@@ -495,7 +495,7 @@
       ],
       "flags": {},
       "order": 21,
-      "mode": 0,
+      "mode": 4,
       "properties": {
         "cnr_id": "comfy-core",
         "ver": "0.3.64",
@@ -621,11 +621,11 @@
       "type": "PrimitiveStringMultiline",
       "pos": [
         -253.64237894722555,
-        232.01602778829448
+        139.57668703191587
       ],
       "size": [
         491.8273538819187,
-        205.59034302016227
+        298.0296837765409
       ],
       "flags": {},
       "order": 3,
@@ -646,10 +646,10 @@
         }
       ],
       "widgets_values": [
-        "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, (flat anime style:1.7), flat colors. \nroom, bedroom, bed, window, curtains, sun, golden hour, light trail, sun rays, light rays, side lighting. \nshadowed body, half shadowed body, light shadows, shadows on left side.\n1girl, solo.\nlingerie, lace lingerie, bra, panties, garter belt, garter straps.\nhuge breasts, huge hips, curvy hips, thick thighs, narrow waist, pink lips, lipstick.\nfrom side, on bed, kneeling, one eye closed, looking at viewer, smile, seductive smile, seductive gaze, arms behind head. \nspeech bubble with text: \"Wanna come with me?\".\ndetailed face, detailed eyes, enchanting eyes, ultra-detailed eyes."
+        "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, 3d render.\n1girl, solo.\nchun-li, hair bun, double bun, hair ribbon, white ribbon.\nlarge breasts, narrow waist, huge thighs, huge hips, muscular female.\nchina dress, black dress, sleeveless dress, spaghetti strap, black dress, yellow print, dragon printed dress, side slit, white fur stole, fluffy white fur shawl, fur draped over arms, hanfu, red lips, lipstick, shiny lips, eyeshadow, red eyeshadow.\nlooking at viewer, seductive gaze.\nstanding, holding, cup, champagne cup, hand on own hip, drinking from cup, looking down."
       ],
       "widgets_values_named": {
-        "value": "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, (flat anime style:1.7), flat colors. \nroom, bedroom, bed, window, curtains, sun, golden hour, light trail, sun rays, light rays, side lighting. \nshadowed body, half shadowed body, light shadows, shadows on left side.\n1girl, solo.\nlingerie, lace lingerie, bra, panties, garter belt, garter straps.\nhuge breasts, huge hips, curvy hips, thick thighs, narrow waist, pink lips, lipstick.\nfrom side, on bed, kneeling, one eye closed, looking at viewer, smile, seductive smile, seductive gaze, arms behind head. \nspeech bubble with text: \"Wanna come with me?\".\ndetailed face, detailed eyes, enchanting eyes, ultra-detailed eyes."
+        "value": "masterpiece, best quality, score_9, score_8, ultra-detailed, highres, anime screenshot, (anime coloring:1.6), (anime screencap:1.7), dramatic lighting, studio lighting, depth, intrincate details, detailed, very aesthetic, hdr, depth of field, cold colors, vibrant colors, vivid colors, anime illustration, clean_lines, sharp_edges, polished illustration, (illustration:1.5), professional anime artwork, cinematic, cinematic style, cinematic lighting, 3d render.\n1girl, solo.\nchun-li, hair bun, double bun, hair ribbon, white ribbon.\nlarge breasts, narrow waist, huge thighs, huge hips, muscular female.\nchina dress, black dress, sleeveless dress, spaghetti strap, black dress, yellow print, dragon printed dress, side slit, white fur stole, fluffy white fur shawl, fur draped over arms, hanfu, red lips, lipstick, shiny lips, eyeshadow, red eyeshadow.\nlooking at viewer, seductive gaze.\nstanding, holding, cup, champagne cup, hand on own hip, drinking from cup, looking down."
       }
     },
     {
@@ -665,7 +665,7 @@
       ],
       "flags": {},
       "order": 4,
-      "mode": 0,
+      "mode": 4,
       "properties": {
         "aux_id": "vergil-sparda0701/ComfyUI-LoraLoaderPreview",
         "ver": "a0250acb128fa271d589b38e6b8e979b2cc9461e",
@@ -726,7 +726,7 @@
       ],
       "flags": {},
       "order": 18,
-      "mode": 0,
+      "mode": 4,
       "properties": {
         "cnr_id": "comfy-core",
         "ver": "0.50.0",
@@ -777,16 +777,18 @@
       "id": 76,
       "type": "CR String To Combo",
       "pos": [
-        -552.5834082330559,
-        745.1865075847908
+        -514.5492285455559,
+        486.3668256888311
       ],
       "size": [
         271.16796875,
         68.5699548482271
       ],
-      "flags": {},
+      "flags": {
+        "collapsed": true
+      },
       "order": 13,
-      "mode": 0,
+      "mode": 4,
       "properties": {
         "aux_id": "Suzie1/ComfyUI_Comfyroll_CustomNodes",
         "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
@@ -818,16 +820,16 @@
       "id": 77,
       "type": "ConcatStringSingle",
       "pos": [
-        -253.64237894722555,
-        137.25557290792017
+        -546.847836277032,
+        745.1865075847908
       ],
       "size": [
-        490.44388671550337,
-        46
+        265.43239679397607,
+        68.5699548482271
       ],
       "flags": {},
       "order": 14,
-      "mode": 0,
+      "mode": 4,
       "properties": {
         "aux_id": "FizzleDorf/ComfyUI_FizzNodes",
         "ver": "7d6ea60c55ebd1268bd76fa462da052852bff192",
@@ -1001,7 +1003,7 @@
         1024,
         true,
         1024,
-        350738242053500,
+        705722854225634,
         "randomize",
         20,
         8,
@@ -1032,7 +1034,7 @@
         "guide_size": 1024,
         "guide_size_for": true,
         "max_size": 1024,
-        "seed": 350738242053500,
+        "seed": 705722854225634,
         "control_after_generate": "randomize",
         "steps": 20,
         "cfg": 8,
@@ -1261,8 +1263,8 @@
         }
       ],
       "widgets_values": [
-        1064395744481821,
-        "randomize",
+        640559701037000,
+        "fixed",
         32,
         4.5,
         "er_sde",
@@ -1270,8 +1272,8 @@
         1
       ],
       "widgets_values_named": {
-        "seed": 1064395744481821,
-        "control_after_generate": "randomize",
+        "seed": 640559701037000,
+        "control_after_generate": "fixed",
         "steps": 32,
         "cfg": 4.5,
         "sampler": "er_sde",
@@ -1324,7 +1326,7 @@
       ],
       "size": [
         359.43870221065254,
-        242
+        454
       ],
       "flags": {},
       "order": 26,
@@ -1759,10 +1761,10 @@
         }
       ],
       "widgets_values": [
-        "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs"
+        "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs, extra fingers, (extra digits:1.5)"
       ],
       "widgets_values_named": {
-        "value": "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs"
+        "value": "low quality, bad anatomy, extra digits, missing digits, extra limbs, missing limbs, extra fingers, (extra digits:1.5)"
       }
     },
     {
@@ -2043,46 +2045,6 @@
       "VAE"
     ],
     [
-      96,
-      79,
-      0,
-      78,
-      7,
-      "CONDITIONING"
-    ],
-    [
-      97,
-      80,
-      0,
-      78,
-      8,
-      "CONDITIONING"
-    ],
-    [
-      98,
-      62,
-      0,
-      79,
-      0,
-      "CLIP"
-    ],
-    [
-      99,
-      62,
-      0,
-      80,
-      0,
-      "CLIP"
-    ],
-    [
-      100,
-      81,
-      0,
-      78,
-      9,
-      "BBOX_DETECTOR"
-    ],
-    [
       101,
       82,
       0,
@@ -2131,22 +2093,6 @@
       "FLOAT"
     ],
     [
-      110,
-      82,
-      1,
-      78,
-      4,
-      "INT"
-    ],
-    [
-      111,
-      82,
-      2,
-      78,
-      5,
-      "FLOAT"
-    ],
-    [
       113,
       65,
       0,
@@ -2163,22 +2109,6 @@
       "IMAGE"
     ],
     [
-      120,
-      63,
-      0,
-      87,
-      2,
-      "VAE"
-    ],
-    [
-      122,
-      82,
-      3,
-      78,
-      6,
-      "COMBO"
-    ],
-    [
       124,
       74,
       1,
@@ -2193,22 +2123,6 @@
       75,
       0,
       "MODEL"
-    ],
-    [
-      136,
-      78,
-      0,
-      87,
-      1,
-      "IMAGE"
-    ],
-    [
-      137,
-      98,
-      0,
-      89,
-      1,
-      "METADATA"
     ],
     [
       138,
@@ -2329,6 +2243,94 @@
       101,
       0,
       "LATENT"
+    ],
+    [
+      110,
+      82,
+      1,
+      78,
+      4,
+      "INT"
+    ],
+    [
+      111,
+      82,
+      2,
+      78,
+      5,
+      "FLOAT"
+    ],
+    [
+      122,
+      82,
+      3,
+      78,
+      6,
+      "COMBO"
+    ],
+    [
+      96,
+      79,
+      0,
+      78,
+      7,
+      "CONDITIONING"
+    ],
+    [
+      97,
+      80,
+      0,
+      78,
+      8,
+      "CONDITIONING"
+    ],
+    [
+      100,
+      81,
+      0,
+      78,
+      9,
+      "BBOX_DETECTOR"
+    ],
+    [
+      98,
+      62,
+      0,
+      79,
+      0,
+      "CLIP"
+    ],
+    [
+      99,
+      62,
+      0,
+      80,
+      0,
+      "CLIP"
+    ],
+    [
+      136,
+      78,
+      0,
+      87,
+      1,
+      "IMAGE"
+    ],
+    [
+      120,
+      63,
+      0,
+      87,
+      2,
+      "VAE"
+    ],
+    [
+      137,
+      98,
+      0,
+      89,
+      1,
+      "METADATA"
     ]
   ],
   "groups": [
@@ -2444,10 +2446,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.7463880059739455,
+      "scale": 1.1697229388875185,
       "offset": [
-        1160.32840752402,
-        -42.481806188164235
+        1217.3138226305603,
+        159.50966073461612
       ]
     },
     "frontendVersion": "1.62.3",
@@ -2457,7 +2459,12 @@
     "VHS_latentpreviewrate": 0
   },
   "extensions": {
-    "_tensorNodes": []
+    "_tensorNodes": [],
+    "seed_widgets": {
+      "70": 0,
+      "78": 3,
+      "82": 0
+    }
   },
   "version": 0.4,
   "seed_widgets": {
